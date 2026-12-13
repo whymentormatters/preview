@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>Why Mentor Matters? | Amazon #1 Bestseller by Dr. George V Antony</title>
-  <meta name="description" content="Why Mentor Matters? A Must-Read Handbook for MSME Entrepreneurs and Startup Leadership by Dr. George V Antony. Official movement platform launching soon. Available now on Amazon and exclusive Author Hand-Signed Copy via WhatsApp.">
+  <meta name="description" content="Why Mentor Matters? A Must-Read Handbook for MSME Entrepreneurs and Startup Leadership by Dr. George V Antony. Inspiring New Directions, Igniting Ambition. Your RIGHT MENTOR in Every Page.">
   <meta name="keywords" content="Why Mentor Matters, Dr George V Antony, MSME mentorship, startup leadership, Amazon bestseller entrepreneurship, 1 million mentorship movement">
-  
+
   <!-- Open Graph / Social Sharing Meta -->
   <meta property="og:title" content="Why Mentor Matters? | Inspiring New Directions, Igniting Ambition">
-  <meta property="og:description" content="A Must-Read Handbook for MSME Entrepreneurs & Startup Leadership by Dr. George V Antony. Official 1 Million Mentorship Movement. Available now on Amazon.">
+  <meta property="og:description" content="A Must-Read Handbook for MSME Entrepreneurs & Startup Leadership by Dr. George V Antony. Available on Amazon India & Author Hand-Signed Copy via WhatsApp.">
   <meta property="og:image" content="assets/images/book-cover-front.jpg">
   <meta property="og:type" content="book">
 
@@ -38,37 +38,71 @@
         <img src="assets/images/logo-gold.png" alt="Why Mentor Matters - Dr. George V Antony" class="brand-logo-img">
       </a>
 
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="book.html" class="nav-link">The Book</a></li>
+          <li><a href="author.html" class="nav-link">Author</a></li>
+          <li><a href="movement.html" class="nav-link">Movement</a></li>
+          <li><a href="corporate-csr.html" class="nav-link">Corporate &amp; CSR</a></li>
+          <li><a href="campus.html" class="nav-link">Campus</a></li>
+          <li><a href="partner.html" class="nav-link">Partners</a></li>
+          <li><a href="survey.html" class="nav-link">Index</a></li>
+          <li><a href="insights.html" class="nav-link">Insights</a></li>
+        </ul>
+      </nav>
+
       <div class="header-ctas">
-        <div class="status-pill header-status-pill" style="margin-bottom: 0;">
-          <span class="pulse-dot"></span>
-          <span>LAUNCHING SOON</span>
-        </div>
         <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-amazon btn-sm header-amazon-btn">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/></svg>
           <span>BUY (From ₹495)</span>
         </a>
+        <button class="mobile-menu-toggle" id="mobileMenuOpenBtn" aria-label="Open Menu">☰ MENU</button>
       </div>
     </div>
   </header>
 
-  <!-- Main Hero / Coming Soon Interactive Section -->
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <img src="assets/images/logo-gold.png" alt="Why Mentor Matters" style="height: 32px; width: auto;">
+        <button class="mobile-drawer-close" id="mobileMenuCloseBtn" aria-label="Close Menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="book.html">The Book</a></li>
+        <li><a href="author.html">About Dr. George V Antony</a></li>
+        <li><a href="movement.html">1 Million Movement</a></li>
+        <li><a href="corporate-csr.html">Corporate &amp; CSR</a></li>
+        <li><a href="campus.html">Campus Initiative</a></li>
+        <li><a href="partner.html">Partner With Us</a></li>
+        <li><a href="survey.html">Mentorship Index</a></li>
+        <li><a href="insights.html">Insights</a></li>
+      </ul>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px;">
+        <a href="#signed-copy" class="btn btn-whatsapp btn-sm">AUTHOR HAND-SIGNED COPY (₹999)</a>
+        <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-amazon btn-sm">BUY ON AMAZON (From ₹495)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 — HERO SECTION -->
   <main class="hero-coming-soon">
     <canvas id="particleCanvas"></canvas>
-    
+
     <div class="container hero-grid">
       <!-- Left / Primary Content Column -->
       <div class="hero-content-col">
-        <!-- Header Box (Order 1 on mobile) -->
         <div class="hero-header-box">
           <div class="status-pill">
             <span class="pulse-dot"></span>
-            <span>OFFICIAL 1 MILLION MENTORSHIP MOVEMENT PORTAL LAUNCHING SOON</span>
+            <span>OFFICIAL 1 MILLION MENTORSHIP MOVEMENT</span>
           </div>
 
           <h1 class="hero-title">
             WHY MENTOR <span class="gold-gradient-text">MATTERS?</span>
           </h1>
-          
+
           <div class="hero-tagline">
             Inspiring New Directions, Igniting Ambition
           </div>
@@ -80,14 +114,13 @@
           </div>
         </div>
 
-        <!-- Description Paragraph (Order 4 on mobile) -->
         <p class="hero-desc">
           Every entrepreneur has questions. Every founder faces decisions. Every aspiring leader reaches moments when experience makes the ultimate difference.<br><br>
-          <strong>The right mentor can change the trajectory of a business — and a life.</strong> 
-          While our comprehensive national mentorship platform is preparing for launch, you can order the handbook directly on Amazon or secure an exclusive Author Hand-Signed Copy today.
+          <strong>The right mentor can change the trajectory of a business — and a life.</strong>
+          <em>Why Mentor Matters?</em> is a practical handbook for MSME entrepreneurs, startup founders, business leaders, aspiring entrepreneurs and the next generation of changemakers.
         </p>
 
-        <!-- Amazon Quick Buy Box (Order 3 on mobile) -->
+        <!-- Amazon & Author Hand-Signed Copy Buy Card -->
         <div class="amazon-buy-card">
           <div class="buy-card-top">
             <div class="amazon-stars">
@@ -97,7 +130,6 @@
             <span class="prime-badge">Prime</span>
           </div>
 
-          <!-- Format Selector (Paperback, Hardcover, Author Hand-Signed Copy) -->
           <div class="edition-selector-pills">
             <div class="edition-pill featured">
               <div class="edition-pill-header">
@@ -124,69 +156,40 @@
 
           <div class="buy-card-actions">
             <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-amazon btn-lg">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
-              </svg>
-              <span>BUY ON AMAZON (From ₹495)</span>
-              <span style="font-size: 1.1rem; margin-left: 2px;">→</span>
+              <span>BUY THE BOOK (From ₹495) →</span>
             </a>
-            
+
             <button class="btn btn-glass open-excerpt-btn">
-              <span>📖 Look Inside / Excerpt</span>
+              <span>📖 Look Inside</span>
             </button>
           </div>
 
           <div class="stock-indicator">
             <span class="stock-pulse-dot"></span>
-            <span>In Stock • Fast Dispatch via Amazon India</span>
+            <span>In Stock on Amazon India • Author Hand-Signed Copy Available via WhatsApp</span>
           </div>
         </div>
 
-        <!-- Launch Countdown Box (Order 5 on mobile) -->
-        <div class="countdown-box">
-          <div class="countdown-label">
-            <span>FULL ECOSYSTEM PLATFORM LAUNCH IN</span>
-            <span style="color: var(--primary-gold);">LIVE COUNTDOWN</span>
+        <div class="countdown-box" style="text-align: center;">
+          <div class="countdown-label" style="justify-content: center; gap: 10px;">
+            <span>OUR MISSION: PUT MENTORSHIP IN THE HANDS OF 1 MILLION PEOPLE</span>
           </div>
-
-          <div class="countdown-digits">
-            <div class="digit-unit">
-              <div class="digit-num" id="cdDays">10</div>
-              <div class="digit-name">Days</div>
-            </div>
-            <div class="digit-unit">
-              <div class="digit-num" id="cdHours">00</div>
-              <div class="digit-name">Hours</div>
-            </div>
-            <div class="digit-unit">
-              <div class="digit-num" id="cdMins">00</div>
-              <div class="digit-name">Minutes</div>
-            </div>
-            <div class="digit-unit">
-              <div class="digit-num" id="cdSecs">00</div>
-              <div class="digit-name">Seconds</div>
-            </div>
+          <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <a href="movement.html" class="btn btn-gold btn-sm">JOIN THE 1 MILLION MOVEMENT →</a>
+            <a href="book.html" class="btn btn-glass btn-sm">EXPLORE CHAPTERS</a>
           </div>
-
-          <!-- Email Early Access Form -->
-          <form class="notify-form" id="notifyForm">
-            <input type="email" id="notifyEmail" class="notify-input" placeholder="Enter email for early platform access..." required>
-            <button type="submit" class="btn btn-gold btn-sm">NOTIFY ME</button>
-          </form>
         </div>
       </div>
 
-      <!-- Right 3D Interactive Book Showcase (Order 2 on mobile!) -->
+      <!-- Right 3D Interactive Book Showcase -->
       <div class="book-interactive-stage">
         <div class="book-scene-wrapper">
-          <!-- Bestseller Seal permanently pinned to book corner -->
           <div class="bestseller-seal">
             <span class="seal-small">AMAZON</span>
             <span class="seal-big">#1</span>
             <span class="seal-small">BESTSELLER</span>
           </div>
 
-          <!-- 3D Scene Viewport -->
           <div class="book-3d-scene" id="book3dScene" title="Click or swipe to interact with 3D book">
             <div class="book-object" id="bookObject">
               <div class="book-face-front"></div>
@@ -196,11 +199,9 @@
             </div>
           </div>
 
-          <!-- Floor shadow -->
           <div class="book-floor-shadow"></div>
         </div>
 
-        <!-- Book Interactive Controls Toolbar -->
         <div class="book-controls-bar">
           <button class="book-control-btn active" onclick="setBookView('front', this)">Front</button>
           <button class="book-control-btn" onclick="setBookView('back', this)">Back</button>
@@ -209,8 +210,7 @@
         </div>
 
         <div class="touch-hint">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 11.24V7.5a2.5 2.5 0 0 1 5 0v3.74c1.21-.81 2-2.18 2-3.74C16 5.01 13.99 3 11.5 3S7 5.01 7 7.5c0 1.56.79 2.93 2 3.74zM18.84 15.25l-4.59-4.59a.996.996 0 0 0-1.41 0l-1.34 1.34V7.5a1 1 0 0 0-2 0v7.19l-2.61-.55a1.002 1.002 0 0 0-1.12.44l-.79 1.18 4.7 4.7c.38.38.89.59 1.41.59h6.12c1.02 0 1.88-.77 1.98-1.78l.45-4.53c.06-.55-.16-1.1-.6-1.49z"/></svg>
-          <span>Drag or swipe with finger to inspect in 3D</span>
+          <span>Drag or swipe to inspect the book in 3D</span>
         </div>
       </div>
     </div>
@@ -234,120 +234,223 @@
     </div>
   </section>
 
-  <!-- Author Hand-Signed Copy Spotlight Section (Special Standard Gift Edition) -->
-  <section class="signed-copy-section" id="signed-copy">
-    <div class="container">
-      <div class="signed-copy-card">
-        <div class="signed-content">
-          <div class="signed-badge-pill">
-            <span>✨ EXCLUSIVE COLLECTOR'S EDITION</span>
-          </div>
-          <h2 class="signed-title">Author Hand-Signed Copy</h2>
-          <div class="signed-subtitle">Special Standard Gift Edition • Personally Inscribed by Dr. George V Antony</div>
-          <p class="signed-desc">
-            Elevate your personal library or gift an aspiring entrepreneur with an authentic, author-autographed copy of <em>Why Mentor Matters?</em> Each collector's copy features Dr. George V Antony's signature, accompanied by a bespoke leadership inscription or corporate dedication.
-          </p>
-
-          <div class="signed-features-grid">
-            <div class="signed-feature-item">
-              <span>✓</span> Hand-signed signature by the author
-            </div>
-            <div class="signed-feature-item">
-              <span>✓</span> Personalized mentorship inscription
-            </div>
-            <div class="signed-feature-item">
-              <span>✓</span> Ideal executive & founder gift
-            </div>
-            <div class="signed-feature-item">
-              <span>✓</span> Direct WhatsApp order coordination
-            </div>
-          </div>
-        </div>
-
-        <div class="signed-action-box">
-          <div class="signed-tagline-quote">“Your RIGHT MENTOR in Every Page”</div>
-          <div class="signed-price-display">
-            <span class="signed-price-val">₹999</span>
-            <span class="signed-price-label">Special Gift Edition</span>
-          </div>
-
-          <!-- Quick WhatsApp Order Form -->
-          <form class="signed-order-form" onsubmit="handleSignedOrder(event)">
-            <div class="signed-form-group">
-              <label for="signedName" class="signed-form-label">Full Name *</label>
-              <input type="text" id="signedName" class="signed-input" placeholder="Enter your full name" required>
-            </div>
-            <div class="signed-form-group">
-              <label for="signedAddress" class="signed-form-label">Delivery Address & PIN Code *</label>
-              <textarea id="signedAddress" class="signed-input signed-textarea" rows="2" placeholder="House/Flat, Street, City, State, PIN code" required></textarea>
-            </div>
-            <div class="signed-form-group">
-              <label for="signedPhone" class="signed-form-label">Phone / WhatsApp Number *</label>
-              <input type="tel" id="signedPhone" class="signed-input" placeholder="e.g. 9072004596" required>
-            </div>
-            <div class="signed-form-group">
-              <label for="signedNote" class="signed-form-label">Custom Inscription Note (Optional)</label>
-              <input type="text" id="signedNote" class="signed-input" placeholder="Name to inscribe or special message">
-            </div>
-
-            <button type="submit" class="btn btn-whatsapp btn-lg" style="width: 100%; margin-top: 4px;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24m4.52 11.53c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.43 1.03 2.6c.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/>
-              </svg>
-              <span>SEND ORDER TO WHATSAPP (₹999)</span>
-            </button>
-          </form>
-
-          <div class="whatsapp-direct-note">
-            <span>Direct WhatsApp: <a href="https://wa.me/919072004596?text=Hello%20Dr.%20George%20V%20Antony%2C%0A%0AI%20would%20like%20to%20order%20the%20Author%20Hand-Signed%20Copy%20of%20Why%20Mentor%20Matters%20(%E2%82%B9999).%0A%0A*DELIVERY%20DETAILS%3A*%0A%E2%80%A2%20Full%20Name%3A%20%0A%E2%80%A2%20Delivery%20Address%3A%20%0A%E2%80%A2%20Phone%20Number%3A%20%0A%E2%80%A2%20Dedication%20Note%20(Optional)%3A%20" target="_blank" rel="noopener" style="color: #25D366; font-weight: 700; text-decoration: underline;">+91 90720 04596</a></span>
-          </div>
+  <!-- 02 — THE BIG QUESTION -->
+  <section class="section-block">
+    <div class="container split-grid">
+      <div>
+        <span class="section-eyebrow">THE BIG QUESTION</span>
+        <h2 class="big-question-title">WHAT IF YOU DIDN’T HAVE TO FIGURE IT ALL OUT ALONE?</h2>
+      </div>
+      <div>
+        <p style="color: var(--text-secondary); font-size: 1.02rem; line-height: 1.75; margin-bottom: 14px;">
+          Entrepreneurship is full of uncertainty. You may have the ambition. You may have the idea. You may even have the resources.
+        </p>
+        <p style="color: var(--text-secondary); font-size: 1.02rem; line-height: 1.75;">
+          <strong>But experience is something you cannot download overnight.</strong> A mentor brings another perspective to the table — someone who has faced difficult decisions, learned from mistakes and can help you see possibilities you may not see yourself.
+        </p>
+        <div class="quote-highlight-box">
+          <blockquote>
+            “A mentor doesn’t build your journey for you.<br>A mentor helps you navigate it better.”
+          </blockquote>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Author Feature Section with Real Photo -->
-  <section class="author-highlight-section">
+  <!-- 03 — THE PROBLEM -->
+  <section class="section-block alt-bg">
     <div class="container">
-      <div class="author-card-flex">
-        <div class="author-photo-wrapper">
-          <img src="assets/images/author-portrait.png" alt="Dr. George V Antony" class="author-photo-img">
+      <div class="section-head-center">
+        <span class="section-eyebrow">THE PROBLEM</span>
+        <h2 class="section-title">AMBITION IS NOT THE PROBLEM.</h2>
+        <p class="section-subtitle">The gap is often guidance.</p>
+      </div>
+
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-num">CARD 01</div>
+          <h3>TOO MANY DECISIONS</h3>
+          <p>Entrepreneurs make hundreds of decisions with incomplete information. The right perspective at the right time can prevent expensive mistakes.</p>
         </div>
-
-        <div class="author-info-content">
-          <span class="section-eyebrow">MEET THE AUTHOR</span>
-          <h2>Dr. George V Antony</h2>
-          <div class="author-title-tag">Edupreneur • Business Transformation Specialist • Author • Startup Mentor</div>
-          
-          <p class="author-bio">
-            With over <strong>28+ years of extensive leadership experience</strong> spanning banking, entrepreneurship, higher education, consulting, executive training, research, and startup mentoring, Dr. George V Antony bridges the critical gap between strategic business ambitions and lived entrepreneurial experience.
-          </p>
-
-          <div class="author-badges">
-            <span class="author-badge-item">★ 28+ Years Leadership</span>
-            <span class="author-badge-item">★ MSME & Startup Ecosystem Advisor</span>
-            <span class="author-badge-item">★ Catalyst for MSME Growth & Resilience</span>
-          </div>
-
-          <div class="author-actions-wrap">
-            <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-gold btn-sm">ORDER ON AMAZON (From ₹495) →</a>
-            <a href="#signed-copy" class="btn btn-whatsapp btn-sm">AUTHOR HAND-SIGNED COPY (₹999)</a>
-          </div>
+        <div class="problem-card">
+          <div class="problem-num">CARD 02</div>
+          <h3>EXPERIENCE TAKES TIME</h3>
+          <p>Books can provide knowledge. Courses can provide skills. But mentorship provides something different: <strong>context, perspective and lived experience.</strong></p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-num">CARD 03</div>
+          <h3>NO ONE SHOULD BUILD ALONE</h3>
+          <p>The entrepreneurial journey becomes stronger when experience is shared. <strong>Knowledge grows when it is passed forward.</strong></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- VIP Endorsements Section (Exact Back Cover Quotes) -->
+  <!-- 04 — INTRODUCING THE BOOK -->
+  <section class="section-block">
+    <div class="container book-showcase-grid">
+      <div>
+        <img src="assets/images/book-cover-full.jpg" alt="Why Mentor Matters Full Jacket Spread" class="book-spread-img">
+      </div>
+      <div>
+        <span class="section-eyebrow">THE BOOK THAT STARTED THE MOVEMENT</span>
+        <h2 class="section-title" style="text-align: left;">WHY MENTOR MATTERS?</h2>
+        <p style="color: var(--primary-gold-light); font-weight: 600; margin: 8px 0 16px;">
+          A Must-Read Handbook for MSME Entrepreneurs and Startup Leadership
+        </p>
+        <p style="color: var(--text-secondary); line-height: 1.7; font-size: 0.96rem;">
+          Written for people who are building, leading, transforming and aspiring to create something meaningful. <em>Why Mentor Matters?</em> explores the transformative role of mentorship in entrepreneurship and leadership — and why the right guidance makes every journey clearer, stronger and more purposeful.
+        </p>
+
+        <div class="benefits-4-grid">
+          <div class="benefit-tile">
+            <h4>THINK BETTER</h4>
+            <p>Develop greater clarity around challenges and opportunities.</p>
+          </div>
+          <div class="benefit-tile">
+            <h4>DECIDE BETTER</h4>
+            <p>Approach important business decisions with seasoned perspective.</p>
+          </div>
+          <div class="benefit-tile">
+            <h4>GROW BETTER</h4>
+            <p>Build sustainable businesses with stronger financial foundations.</p>
+          </div>
+          <div class="benefit-tile">
+            <h4>LEAD BETTER</h4>
+            <p>Develop the custodian mindset required to lead people and organisations.</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="book.html" class="btn btn-gold">DISCOVER THE BOOK →</a>
+          <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-glass">BUY YOUR COPY →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 — THE MENTORSHIP ADVANTAGE -->
+  <section class="section-block alt-bg">
+    <div class="container">
+      <div class="section-head-center">
+        <span class="section-eyebrow">THE MENTORSHIP ADVANTAGE</span>
+        <h2 class="section-title">MENTORSHIP CAN CHANGE THE WAY YOU SEE THE JOURNEY.</h2>
+        <p class="section-subtitle">Click each stage along the mentorship pathway below to explore how lived experience transforms enterprise growth.</p>
+      </div>
+
+      <div class="pathway-track">
+        <button class="pathway-node active" data-title="01. EXPERIENCE" data-desc="Lived years across market cycles, failures, recoveries, and institutional growth — insight you cannot download overnight.">
+          <span class="pathway-step-num">STEP 01</span>EXPERIENCE
+        </button>
+        <button class="pathway-node" data-title="02. PERSPECTIVE" data-desc="A trusted mentor asks the questions that matter, challenges blind spots, and helps you see possibilities you could not see alone.">
+          <span class="pathway-step-num">STEP 02</span>PERSPECTIVE
+        </button>
+        <button class="pathway-node" data-title="03. CLARITY" data-desc="Filtering operational noise and conflicting advice so MSME owners and founders focus on what truly moves the needle.">
+          <span class="pathway-step-num">STEP 03</span>CLARITY
+        </button>
+        <button class="pathway-node" data-title="04. DECISION" data-desc="Turning uncertainty into disciplined strategic choices across capital allocation, governance, and Indian government initiatives.">
+          <span class="pathway-step-num">STEP 04</span>DECISION
+        </button>
+        <button class="pathway-node" data-title="05. ACTION" data-desc="Translating counsel into measurable execution milestones, advisory board alignment, and accountable follow-through.">
+          <span class="pathway-step-num">STEP 05</span>ACTION
+        </button>
+        <button class="pathway-node" data-title="06. GROWTH" data-desc="Building resilient, custodian-led enterprises capable of sustainable scale across unpredictable markets.">
+          <span class="pathway-step-num">STEP 06</span>GROWTH
+        </button>
+      </div>
+
+      <div class="pathway-insight-panel">
+        <h4 id="pathwayInsightTitle">01. EXPERIENCE</h4>
+        <p id="pathwayInsightText">Lived years across market cycles, failures, recoveries, and institutional growth — insight you cannot download overnight.</p>
+      </div>
+
+      <div style="text-align: center;">
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.3rem, 3vw, 1.9rem); color: var(--primary-gold-light);">
+          Experience shared becomes wisdom multiplied.
+        </h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 — WHO IS THIS FOR? -->
+  <section class="section-block">
+    <div class="container">
+      <div class="section-head-center">
+        <span class="section-eyebrow">WHO IS THIS FOR?</span>
+        <h2 class="section-title">WHO SHOULD READ WHY MENTOR MATTERS?</h2>
+      </div>
+
+      <div class="audience-grid">
+        <a href="book.html" class="audience-card">
+          <div>
+            <div class="audience-number">01 — ENTREPRENEURS</div>
+            <h3 style="margin: 8px 0;">MSME Owners</h3>
+            <p>For MSME owners navigating growth, uncertainty, financial resilience, and difficult business decisions.</p>
+          </div>
+          <span class="audience-explore">EXPLORE THE BOOK →</span>
+        </a>
+
+        <a href="book.html" class="audience-card">
+          <div>
+            <div class="audience-number">02 — STARTUP FOUNDERS</div>
+            <h3 style="margin: 8px 0;">High-Growth Builders</h3>
+            <p>For founders looking for perspective, strategic clarity, advisory board alignment, and experienced guidance.</p>
+          </div>
+          <span class="audience-explore">EXPLORE THE BOOK →</span>
+        </a>
+
+        <a href="corporate-csr.html" class="audience-card">
+          <div>
+            <div class="audience-number">03 — BUSINESS LEADERS</div>
+            <h3 style="margin: 8px 0;">Corporate Executives</h3>
+            <p>For leaders seeking to strengthen decision-making, custodian leadership, and organisational growth.</p>
+          </div>
+          <span class="audience-explore">CORPORATE PROGRAMMES →</span>
+        </a>
+
+        <a href="campus.html" class="audience-card">
+          <div>
+            <div class="audience-number">04 — ASPIRING ENTREPRENEURS</div>
+            <h3 style="margin: 8px 0;">Students &amp; Professionals</h3>
+            <p>For students and professionals preparing to turn ambitious ideas into sustainable ventures.</p>
+          </div>
+          <span class="audience-explore">CAMPUS INITIATIVE →</span>
+        </a>
+
+        <a href="partner.html" class="audience-card">
+          <div>
+            <div class="audience-number">05 — MENTORS &amp; CONSULTANTS</div>
+            <h3 style="margin: 8px 0;">Experienced Advisors</h3>
+            <p>For seasoned professionals who believe knowledge becomes more valuable when it is shared forward.</p>
+          </div>
+          <span class="audience-explore">BECOME A MENTOR PARTNER →</span>
+        </a>
+
+        <a href="campus.html" class="audience-card">
+          <div>
+            <div class="audience-number">06 — ACADEMICIANS &amp; INSTITUTIONS</div>
+            <h3 style="margin: 8px 0;">Universities &amp; E-Cells</h3>
+            <p>For educators, universities, incubators, and entrepreneurship ecosystems developing tomorrow’s leaders.</p>
+          </div>
+          <span class="audience-explore">INSTITUTIONAL ADOPTION →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 — CREDIBILITY / TRUST WALL -->
   <section class="endorsements-section">
     <div class="container">
       <div class="section-head-center">
         <span class="section-eyebrow">DISTINGUISHED LEADERSHIP PRAISE</span>
-        <h2 class="section-title">A MESSAGE RECOGNISED BY NATIONAL LEADERS</h2>
+        <h2 class="section-title">A MESSAGE THAT HAS RECEIVED THE ATTENTION OF LEADERS</h2>
+        <p class="section-subtitle">
+          <em>Why Mentor Matters?</em> has been recognised and recommended by leaders from public service, banking, business, and professional institutions.
+        </p>
       </div>
 
       <div class="endorsements-swipe-hint">
-        <span>👈 Swipe to view leader reviews 👉</span>
+        <span>👈 Swipe to view leader endorsements 👉</span>
       </div>
 
       <div class="endorsements-grid" id="endorsementsGrid">
@@ -374,7 +477,7 @@
             <div class="bubble-initials">LB</div>
             <div class="bubble-author-info">
               <h4>Mr. Loknath Behera IPS (Retd.)</h4>
-              <p>MD, Kochi Metro Rail Ltd. | Former DGP & State Police Chief, Kerala</p>
+              <p>MD, Kochi Metro Rail Ltd. | Former DGP &amp; State Police Chief, Kerala</p>
             </div>
           </div>
         </div>
@@ -388,7 +491,7 @@
             <div class="bubble-initials">PD</div>
             <div class="bubble-author-info">
               <h4>Mr. Preman Dinaraj, IAAS (Retd.)</h4>
-              <p>Chairman, KSP&IFC Ltd. | Former Chairman, KSERC</p>
+              <p>Chairman, KSP&amp;IFC Ltd. | Former Chairman, KSERC</p>
             </div>
           </div>
         </div>
@@ -424,16 +527,192 @@
     </div>
   </section>
 
+  <!-- 08 — OFFICIAL BOOK LAUNCH -->
+  <section class="section-block">
+    <div class="container">
+      <div class="launch-banner">
+        <img src="assets/images/launch-event.jpg" alt="Official Book Launch of Why Mentor Matters" class="launch-banner-img">
+        <div class="launch-overlay">
+          <span class="section-eyebrow">A JOURNEY THAT HAS ALREADY BEGUN</span>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 12px;">FROM A BOOK TO A MOVEMENT</h2>
+          <p style="color: var(--text-secondary); max-width: 720px; line-height: 1.7; margin-bottom: 20px;">
+            <em>Why Mentor Matters?</em> was officially launched in the presence of distinguished leaders, marking the beginning of a larger national mission — to make entrepreneurial wisdom and mentorship accessible across India.
+          </p>
+          <a href="movement.html" class="btn btn-gold">EXPLORE THE 1 MILLION MOVEMENT →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 — ABOUT THE AUTHOR -->
+  <section class="author-highlight-section">
+    <div class="container">
+      <div class="author-card-flex">
+        <div class="author-photo-wrapper">
+          <img src="assets/images/author-portrait.png" alt="Dr. George V Antony" class="author-photo-img">
+        </div>
+
+        <div class="author-info-content">
+          <span class="section-eyebrow">MEET THE AUTHOR</span>
+          <h2>Dr. George V Antony</h2>
+          <div class="author-title-tag">Edupreneur • Business Transformation Specialist • Author • Startup Mentor</div>
+
+          <p class="author-bio">
+            With extensive experience spanning <strong>28+ years across banking, entrepreneurship, education, consulting, training, research, and mentoring</strong>, Dr. George V Antony brings together deep professional insight and a commitment to helping individuals and organisations grow.
+          </p>
+
+          <div class="author-badges">
+            <span class="author-badge-item">★ 28+ Years Experience</span>
+            <span class="author-badge-item">★ MSME &amp; Startup Ecosystem Advisor</span>
+            <span class="author-badge-item">★ Catalyst for MSME Growth &amp; Resilience</span>
+          </div>
+
+          <div class="author-actions-wrap">
+            <a href="author.html" class="btn btn-gold btn-sm">READ THE AUTHOR'S STORY →</a>
+            <a href="#signed-copy" class="btn btn-whatsapp btn-sm">AUTHOR HAND-SIGNED COPY (₹999)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHOR HAND-SIGNED COPY SPOTLIGHT -->
+  <section class="signed-copy-section" id="signed-copy">
+    <div class="container">
+      <div class="signed-copy-card">
+        <div class="signed-content">
+          <div class="signed-badge-pill">
+            <span>✨ EXCLUSIVE COLLECTOR'S EDITION</span>
+          </div>
+          <h2 class="signed-title">Author Hand-Signed Copy</h2>
+          <div class="signed-subtitle">Special Standard Gift Edition • Personally Inscribed by Dr. George V Antony</div>
+          <p class="signed-desc">
+            Elevate your personal library or gift an aspiring entrepreneur with an authentic, author-autographed copy of <em>Why Mentor Matters?</em> Each collector's copy features Dr. George V Antony's hand-signed signature, accompanied by a bespoke leadership inscription or corporate dedication.
+          </p>
+
+          <div class="signed-features-grid">
+            <div class="signed-feature-item">
+              <span>✓</span> Hand-signed signature by the author
+            </div>
+            <div class="signed-feature-item">
+              <span>✓</span> Personalized mentorship inscription
+            </div>
+            <div class="signed-feature-item">
+              <span>✓</span> Ideal executive &amp; founder gift
+            </div>
+            <div class="signed-feature-item">
+              <span>✓</span> Direct WhatsApp order coordination
+            </div>
+          </div>
+        </div>
+
+        <div class="signed-action-box">
+          <div class="signed-tagline-quote">“Your RIGHT MENTOR in Every Page”</div>
+          <div class="signed-price-display">
+            <span class="signed-price-val">₹999</span>
+            <span class="signed-price-label">Author Hand-Signed Copy</span>
+          </div>
+
+          <form class="signed-order-form" onsubmit="handleSignedOrder(event)">
+            <div class="signed-form-group">
+              <label for="signedName" class="signed-form-label">Full Name *</label>
+              <input type="text" id="signedName" class="signed-input" placeholder="Enter your full name" required>
+            </div>
+            <div class="signed-form-group">
+              <label for="signedAddress" class="signed-form-label">Delivery Address &amp; PIN Code *</label>
+              <textarea id="signedAddress" class="signed-input signed-textarea" rows="2" placeholder="House/Flat, Street, City, State, PIN code" required></textarea>
+            </div>
+            <div class="signed-form-group">
+              <label for="signedPhone" class="signed-form-label">Phone / WhatsApp Number *</label>
+              <input type="tel" id="signedPhone" class="signed-input" placeholder="e.g. 9072004596" required>
+            </div>
+            <div class="signed-form-group">
+              <label for="signedNote" class="signed-form-label">Custom Inscription Note (Optional)</label>
+              <input type="text" id="signedNote" class="signed-input" placeholder="Name to inscribe or special message">
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp btn-lg" style="width: 100%; margin-top: 4px;">
+              <span>SEND ORDER TO WHATSAPP (₹999)</span>
+            </button>
+          </form>
+
+          <div class="whatsapp-direct-note">
+            <span>Direct WhatsApp: <a href="https://wa.me/919072004596?text=Hello%20Dr.%20George%20V%20Antony%2C%0A%0AI%20would%20like%20to%20order%20the%20Author%20Hand-Signed%20Copy%20of%20Why%20Mentor%20Matters%20(%E2%82%B9999).%0A%0A*DELIVERY%20DETAILS%3A*%0A%E2%80%A2%20Full%20Name%3A%20%0A%E2%80%A2%20Delivery%20Address%3A%20%0A%E2%80%A2%20Phone%20Number%3A%20%0A%E2%80%A2%20Dedication%20Note%20(Optional)%3A%20" target="_blank" rel="noopener" style="color: #25D366; font-weight: 700; text-decoration: underline;">+91 90720 04596</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM PORTALS OVERVIEW -->
+  <section class="section-block alt-bg">
+    <div class="container">
+      <div class="section-head-center">
+        <span class="section-eyebrow">EXPLORE THE PLATFORM</span>
+        <h2 class="section-title">PARTNERSHIPS, CSR &amp; INSTITUTIONAL PROGRAMMES</h2>
+      </div>
+
+      <div class="ecosystem-grid">
+        <a href="corporate-csr.html" class="ecosystem-card">
+          <img src="assets/images/corporate-bg.jpg" alt="Corporate & CSR Initiative" class="ecosystem-card-bg">
+          <div class="ecosystem-card-inner">
+            <span class="audience-number">CORPORATE &amp; CSR</span>
+            <h3>1,000 Books Can Start a Movement</h3>
+            <p>Equip leadership teams, clients, women entrepreneurs, and MSME communities through corporate bulk bundles and CSR sponsorship.</p>
+          </div>
+          <span class="audience-explore">EXPLORE CORPORATE &amp; CSR →</span>
+        </a>
+
+        <a href="campus.html" class="ecosystem-card">
+          <img src="assets/images/campus-bg.jpg" alt="Campus Mentorship Initiative" class="ecosystem-card-bg">
+          <div class="ecosystem-card-inner">
+            <span class="audience-number">CAMPUS INITIATIVE</span>
+            <h3>Empower the Next Generation</h3>
+            <p>Bring book adoption, entrepreneurship workshops, founder fireside chats, and campus mentorship challenges to universities &amp; E-Cells.</p>
+          </div>
+          <span class="audience-explore">BRING IT TO CAMPUS →</span>
+        </a>
+
+        <a href="survey.html" class="ecosystem-card">
+          <div class="ecosystem-card-inner">
+            <span class="audience-number">INDIA MENTORSHIP INDEX</span>
+            <h3>How Strong Is Your Ecosystem?</h3>
+            <p>Take our 5-question Mentorship Diagnostic to evaluate your enterprise readiness and unlock tailored strategic insights.</p>
+          </div>
+          <span class="audience-explore">TAKE DIAGNOSTIC SURVEY →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 19 — FINAL DRAMATIC CTA -->
+  <section class="final-cta-section">
+    <div class="container">
+      <span class="gold-badge">1 MILLION MENTORSHIP MOVEMENT</span>
+      <h2 class="final-cta-title">SOME JOURNEYS CHANGE WHEN SOMEONE SHARES THE ROAD.</h2>
+      <p class="page-hero-sub">
+        You can be the person looking for guidance. You can be the person sharing experience. Or you can help put that experience into the hands of thousands of others. <strong>Wherever you are in the journey, there is a role for you.</strong>
+      </p>
+
+      <div class="final-cta-actions">
+        <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-amazon btn-lg">BUY THE BOOK (From ₹495)</a>
+        <a href="#signed-copy" class="btn btn-whatsapp btn-lg">AUTHOR HAND-SIGNED COPY (₹999)</a>
+        <a href="corporate-csr.html" class="btn btn-gold btn-lg">ORDER IN BULK / CSR</a>
+        <a href="campus.html" class="btn btn-glass btn-lg">BRING IT TO CAMPUS</a>
+      </div>
+    </div>
+  </section>
+
   <!-- Look Inside / Excerpt Modal -->
   <div class="modal-backdrop" id="excerptModal">
     <div class="modal-content-card">
       <button class="modal-close-btn" id="closeExcerptModal">&times;</button>
-      
+
       <span class="section-eyebrow">INSIDE THE PAGES</span>
       <h2 style="font-family: var(--font-serif); font-size: 1.6rem; margin-bottom: 14px; color: #FFF;">
         Why Mentor Matters? — Book Preview
       </h2>
-      
+
       <div style="color: var(--text-secondary); line-height: 1.75; font-size: 0.94rem;">
         <p style="margin-bottom: 16px;">
           <em>“Whether you are leading an MSME or steering a Startup, entrepreneurs and business leadership are often exposed to multitudinous challenges both at the micro and macro levels. This book explains how the right mentor can help overcome these obstacles, offering perspicacity for leadership effectiveness and decision making that ensures financial stability and business growth.”</em>
@@ -460,7 +739,7 @@
     </div>
   </div>
 
-  <!-- Mobile Sticky Bottom Buy Bar (Optimized for One-Thumb Purchasing) -->
+  <!-- Mobile Sticky Bottom Buy Bar -->
   <aside class="mobile-sticky-buy-bar">
     <div class="mobile-bar-inner">
       <div class="mobile-price-tag">
@@ -476,9 +755,6 @@
           <span>Author Hand-Signed Copy</span>
         </a>
         <a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener" class="btn btn-amazon btn-sm mobile-bar-btn">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
-          </svg>
           <span>AMAZON</span>
         </a>
       </div>
@@ -497,18 +773,30 @@
         <span>Your RIGHT MENTOR in Every Page</span>
         <span class="gold-sparkle">✦</span>
       </div>
-      
-      <p style="margin-bottom: 16px; font-size: 0.82rem; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-        A national mentorship movement inspired by the handbook by Dr. George V Antony. 
-        Publisher: GA GREENAPPLE | Available on Amazon India & Author Hand-Signed Copy via WhatsApp.
+
+      <p style="margin-bottom: 16px; font-size: 0.82rem; max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+        A national mentorship movement inspired by the handbook by Dr. George V Antony.
+        Publisher: GA GREENAPPLE | Available on Amazon India &amp; Author Hand-Signed Copy via WhatsApp.
       </p>
 
       <ul class="footer-links">
-        <li><a href="https://www.amazon.in/Matters-must-read-handbook-Entrepreneurs-Leadership/dp/9358478047" target="_blank" rel="noopener">Buy on Amazon</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="book.html">The Book</a></li>
+        <li><a href="author.html">About the Author</a></li>
+        <li><a href="movement.html">1 Million Movement</a></li>
+        <li><a href="corporate-csr.html">Corporate &amp; CSR</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="partner.html">Partners</a></li>
+        <li><a href="survey.html">Mentorship Index</a></li>
+        <li><a href="insights.html">Insights</a></li>
         <li><a href="#signed-copy" style="color: #34D399; font-weight: 700;">Author Hand-Signed Copy (WhatsApp 9072004596)</a></li>
-        <li><a href="#excerptModal" class="open-excerpt-btn">Look Inside</a></li>
         <li><a href="mailto:whymentormatters@gmail.com">whymentormatters@gmail.com</a></li>
       </ul>
+
+      <form class="notify-form" style="max-width: 440px; margin: 0 auto 22px;" onsubmit="handleNewsletterSignup(event)">
+        <input type="email" class="notify-input" placeholder="Stay connected — enter email for movement updates" required>
+        <button type="submit" class="btn btn-gold btn-sm">SUBSCRIBE →</button>
+      </form>
 
       <p style="font-size: 0.75rem; opacity: 0.6;">
         © 2026 Why Mentor Matters? All Rights Reserved. 1 Million Mentorship Movement.

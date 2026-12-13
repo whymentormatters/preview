@@ -4,11 +4,16 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initMobileDrawer();
   initParticleCanvas();
   initInteractive3DBook();
   initCountdownTimer();
   initNotificationForm();
   initExcerptModal();
+  initMentorshipPathway();
+  initCorporateEstimator();
+  initSurveyDiagnostic();
+  initInsightsPage();
 });
 
 /* --------------------------------------------------------------------------
@@ -364,4 +369,194 @@ window.handleSignedOrder = function(e) {
 
   const url = `https://wa.me/919072004596?text=${encodeURIComponent(text)}`;
   window.open(url, '_blank');
+};
+
+/* --------------------------------------------------------------------------
+   7. Mobile Navigation Drawer
+   -------------------------------------------------------------------------- */
+function initMobileDrawer() {
+  const openBtn = document.getElementById('mobileMenuOpenBtn');
+  const closeBtn = document.getElementById('mobileMenuCloseBtn');
+  const drawer = document.getElementById('mobileNavDrawer');
+  if (!openBtn || !drawer) return;
+
+  const openDrawer = () => {
+    drawer.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeDrawer = () => {
+    drawer.classList.remove('open');
+    document.body.style.overflow = 'auto';
+  };
+
+  openBtn.addEventListener('click', openDrawer);
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  drawer.addEventListener('click', (e) => {
+    if (e.target === drawer) closeDrawer();
+  });
+
+  drawer.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', closeDrawer);
+  });
+}
+
+/* --------------------------------------------------------------------------
+   8. Signature Mentorship Advantage Pathway (Homepage)
+   -------------------------------------------------------------------------- */
+function initMentorshipPathway() {
+  const nodes = document.querySelectorAll('.pathway-node');
+  const titleEl = document.getElementById('pathwayInsightTitle');
+  const textEl = document.getElementById('pathwayInsightText');
+  if (!nodes.length || !titleEl || !textEl) return;
+
+  nodes.forEach(node => {
+    node.addEventListener('click', () => {
+      nodes.forEach(n => n.classList.remove('active'));
+      node.classList.add('active');
+      titleEl.innerText = node.getAttribute('data-title') || '';
+      textEl.innerText = node.getAttribute('data-desc') || '';
+    });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   9. Corporate Bulk Volume & Impact Estimator (corporate-csr.html)
+   -------------------------------------------------------------------------- */
+function initCorporateEstimator() {
+  const slider = document.getElementById('copiesSlider');
+  const copiesVal = document.getElementById('copiesVal');
+  const impactVal = document.getElementById('impactVal');
+  if (!slider || !copiesVal || !impactVal) return;
+
+  const updateEstimator = () => {
+    const copies = parseInt(slider.value, 10) || 1000;
+    const leadersReached = copies * 3;
+    copiesVal.innerText = `${copies.toLocaleString('en-IN')} Copies`;
+    impactVal.innerText = `${leadersReached.toLocaleString('en-IN')} Potential Readers & Teams Reached`;
+  };
+
+  slider.addEventListener('input', updateEstimator);
+  updateEstimator();
+}
+
+/* --------------------------------------------------------------------------
+   10. India Mentorship Index Diagnostic (survey.html)
+   -------------------------------------------------------------------------- */
+function initSurveyDiagnostic() {
+  const form = document.getElementById('mentorshipSurveyForm');
+  const resultBox = document.getElementById('surveyResult');
+  const scoreVal = document.getElementById('scoreVal');
+  const scoreTitle = document.getElementById('scoreTitle');
+  const scoreAdvice = document.getElementById('scoreAdvice');
+  if (!form || !resultBox) return;
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    let total = 0;
+    ['q1', 'q2', 'q3', 'q4', 'q5'].forEach(key => {
+      total += parseInt(data.get(key) || '0', 10);
+    });
+
+    let title = '';
+    let advice = '';
+    if (total >= 80) {
+      title = 'Custodian-Ready Mentorship Ecosystem';
+      advice = 'Your organization already practices structured advisory alignment. Why Mentor Matters? will help you formalize KPIs, mentor accountability, and institutional knowledge transfer.';
+    } else if (total >= 50) {
+      title = 'Emerging Advisory Foundation';
+      advice = 'You value guidance, but critical decisions still rely on informal advice or internal trial-and-error. Chapter frameworks in Why Mentor Matters? can bridge this clarity gap.';
+    } else {
+      title = 'High-Risk Solitary Leadership Stage';
+      advice = 'Building without seasoned external perspective exposes your enterprise to avoidable missteps. Start with Chapters 1–5 of Why Mentor Matters? to align with the right mentor.';
+    }
+
+    scoreVal.innerText = `${total}/100`;
+    scoreTitle.innerText = title;
+    scoreAdvice.innerText = advice;
+    resultBox.style.display = 'block';
+    resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   11. Insights Filter & Article Modal Reader (insights.html)
+   -------------------------------------------------------------------------- */
+function initInsightsPage() {
+  const tabs = document.querySelectorAll('.filter-tab');
+  const cards = document.querySelectorAll('.article-card');
+  const modal = document.getElementById('articleModal');
+  const modalTag = document.getElementById('articleModalTag');
+  const modalTitle = document.getElementById('articleModalTitle');
+  const modalBody = document.getElementById('articleModalBody');
+  const closeBtn = document.getElementById('closeArticleModal');
+
+  if (tabs.length && cards.length) {
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          const cat = card.getAttribute('data-category');
+          card.style.display = (filter === 'all' || cat === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+  }
+
+  if (modal && modalTitle && modalBody) {
+    document.querySelectorAll('.open-article-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (modalTag) modalTag.innerText = btn.getAttribute('data-tag') || 'INSIGHTS';
+        modalTitle.innerText = btn.getAttribute('data-title') || '';
+        modalBody.innerText = btn.getAttribute('data-body') || '';
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    const closeModal = () => {
+      modal.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    };
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+  }
+}
+
+/* --------------------------------------------------------------------------
+   12. Shared Institutional / Inquiry Form Handler (WhatsApp + Toast)
+   -------------------------------------------------------------------------- */
+window.handleInquiryForm = function(e, inquiryType) {
+  if (e) e.preventDefault();
+  const form = e.target;
+  const fields = Array.from(form.querySelectorAll('input, select, textarea'));
+  const summary = fields
+    .map(el => {
+      const label = el.closest('.form-group')?.querySelector('label')?.innerText || el.name || 'Detail';
+      return `• *${label}:* ${el.value.trim()}`;
+    })
+    .filter(line => !line.endsWith(': '))
+    .join('\n');
+
+  showToast(`✓ ${inquiryType} details prepared! Opening WhatsApp to connect directly.`);
+  const text = `Hello Dr. George V Antony Team,\n\n*${inquiryType.toUpperCase()}*\n${summary}`;
+  window.open(`https://wa.me/919072004596?text=${encodeURIComponent(text)}`, '_blank');
+  form.reset();
+};
+
+window.handleNewsletterSignup = function(e) {
+  if (e) e.preventDefault();
+  const form = e.target;
+  const emailInput = form.querySelector('input[type="email"]');
+  if (!emailInput || !emailInput.value) return;
+  showToast(`✓ Subscribed ${emailInput.value.trim()} to Why Mentor Matters? updates!`);
+  emailInput.value = '';
 };
